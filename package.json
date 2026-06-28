@@ -1,0 +1,22 @@
+{
+  "name": "mcp-notes-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mcp-notes-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start:http": "node dist/http.js",
+    "start:stdio": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}

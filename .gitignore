@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env.local
+
+data/notes/*
+!data/notes/.gitkeep
